@@ -1,0 +1,67 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    min-height:100vh;
+}
+
+/* Navbar */
+
+.navbar{
+    background:rgba(15,23,42,.9)!important;
+    backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+}
+
+/* Hero Section */
+
+.hero{
+    padding:100px 0;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:700;
+}
+
+.hero p{
+    color:#cbd5e1;
+    margin-top:20px;
+    font-size:20px;
+}
+
+.btn-custom{
+    background:#2563eb;
+    color:white;
+    padding:12px 30px;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn-custom:hover{
+    transform:translateY(-5px);
+    background:#1d4ed8;
+}
+.card{
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(37,99,235,.4);
+}
